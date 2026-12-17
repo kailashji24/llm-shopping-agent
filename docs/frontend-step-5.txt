@@ -1,0 +1,13 @@
+
+> shopping-agent-frontend@0.1.0 test
+> vitest run
+
+
+ RUN  v4.1.12 D:/Projects/llm-shopping-agent/frontend
+
+
+ Test Files  5 passed (5)
+      Tests  32 passed (32)
+   Start at  10:20:33
+   Duration  4.71s (transform 560ms, setup 1.45s, import 974ms, tests 4.55s, environment 5.22s)
+

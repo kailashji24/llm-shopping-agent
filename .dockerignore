@@ -1,0 +1,13 @@
+.venv
+.venv-python
+.git
+.env
+runtime
+__pycache__
+**/__pycache__
+.pytest_cache
+.ruff_cache
+*.egg-info
+docs
+tests
+frontend

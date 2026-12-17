@@ -1,0 +1,8 @@
+{
+  "health": "passed",
+  "docs": 200,
+  "product_filters": "passed",
+  "cart_add_read_remove": "passed",
+  "missing_key_chat_fallback": "passed",
+  "openapi": "passed"
+}

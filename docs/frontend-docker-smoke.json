@@ -1,0 +1,9 @@
+{
+  "static_frontend": "passed",
+  "built_assets": "passed",
+  "nginx_api_proxy": "passed",
+  "catalog_filters": "passed",
+  "cart_add_read_remove": "passed",
+  "keyless_chat_fallback": "passed",
+  "configured_dev_cors": "passed"
+}

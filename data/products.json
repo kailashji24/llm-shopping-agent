@@ -1,0 +1,374 @@
+[
+  {
+    "id": 1,
+    "name": "AirBeat Lite",
+    "category": "headphones",
+    "description": "Wireless Bluetooth over-ear headphones, 30 hour battery, built-in microphone.",
+    "price": "1499.00",
+    "stock": 12,
+    "tags": [
+      "wireless",
+      "bluetooth",
+      "30h"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "QuietWave ANC",
+    "category": "headphones",
+    "description": "Wireless headphones with active noise cancellation and USB-C charging.",
+    "price": "2799.50",
+    "stock": 8,
+    "tags": [
+      "wireless",
+      "ANC",
+      "USB-C"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "StudioWire Monitor",
+    "category": "headphones",
+    "description": "Wired studio headphones with balanced sound and a 3.5mm jack.",
+    "price": "3299.00",
+    "stock": 6,
+    "tags": [
+      "wired",
+      "studio"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "RunPods Sport",
+    "category": "headphones",
+    "description": "Wireless sweat-resistant earbuds for running, secure ear hooks.",
+    "price": "2199.00",
+    "stock": 0,
+    "tags": [
+      "wireless",
+      "sport"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "TravelSound Pro",
+    "category": "headphones",
+    "description": "Wireless foldable headphones, noise cancellation, 50 hour battery.",
+    "price": "5999.00",
+    "stock": 1,
+    "tags": [
+      "wireless",
+      "ANC",
+      "50h"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "DeskTalk USB",
+    "category": "headphones",
+    "description": "Wired USB headset with boom microphone for calls and meetings.",
+    "price": "999.00",
+    "stock": 20,
+    "tags": [
+      "wired",
+      "USB",
+      "microphone"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "StudyBook 14",
+    "category": "laptops",
+    "description": "14 inch student laptop, 8GB RAM, 256GB SSD, lightweight chassis.",
+    "price": "32999.00",
+    "stock": 5,
+    "tags": [
+      "8GB",
+      "256GB SSD",
+      "14 inch"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "CodeBook 15",
+    "category": "laptops",
+    "description": "15 inch development laptop, 16GB RAM, 512GB SSD, backlit keyboard.",
+    "price": "54999.00",
+    "stock": 4,
+    "tags": [
+      "16GB",
+      "512GB SSD"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "CreatorBook 16",
+    "category": "laptops",
+    "description": "16 inch creative workstation, 32GB RAM, 1TB SSD, dedicated graphics.",
+    "price": "89999.00",
+    "stock": 2,
+    "tags": [
+      "32GB",
+      "1TB SSD",
+      "graphics"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "TravelBook Air",
+    "category": "laptops",
+    "description": "Thin 13 inch travel laptop, 16GB RAM, 512GB SSD, 1.1kg weight.",
+    "price": "62999.00",
+    "stock": 1,
+    "tags": [
+      "13 inch",
+      "1.1kg"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "OfficeBook Basic",
+    "category": "laptops",
+    "description": "15 inch office laptop, 8GB RAM, 512GB SSD, numeric keypad.",
+    "price": "38999.00",
+    "stock": 9,
+    "tags": [
+      "8GB",
+      "512GB SSD"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "GameBook RTX",
+    "category": "laptops",
+    "description": "Gaming laptop, 16GB RAM, 1TB SSD, 144Hz screen, dedicated graphics.",
+    "price": "79999.00",
+    "stock": 0,
+    "tags": [
+      "gaming",
+      "144Hz"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Campus Pack 20L",
+    "category": "backpacks",
+    "description": "Everyday student backpack, 20 litre capacity, padded shoulder straps.",
+    "price": "899.00",
+    "stock": 15,
+    "tags": [
+      "20L",
+      "student"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Commute Shield 25L",
+    "category": "backpacks",
+    "description": "Water-resistant laptop backpack with a padded 15 inch sleeve.",
+    "price": "1799.00",
+    "stock": 12,
+    "tags": [
+      "25L",
+      "laptop",
+      "water-resistant"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Trail Explorer 40L",
+    "category": "backpacks",
+    "description": "Hiking backpack with breathable back panel and rain cover.",
+    "price": "2999.00",
+    "stock": 5,
+    "tags": [
+      "40L",
+      "hiking",
+      "rain cover"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "City Mini 12L",
+    "category": "backpacks",
+    "description": "Compact daily backpack with two zip pockets and bottle holder.",
+    "price": "649.50",
+    "stock": 7,
+    "tags": [
+      "12L",
+      "compact"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Travel Carry 35L",
+    "category": "backpacks",
+    "description": "Cabin travel backpack with clamshell opening and luggage strap.",
+    "price": "3499.00",
+    "stock": 1,
+    "tags": [
+      "35L",
+      "travel"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Office Organiser 28L",
+    "category": "backpacks",
+    "description": "Laptop backpack with document section and cable organiser.",
+    "price": "2299.00",
+    "stock": 0,
+    "tags": [
+      "28L",
+      "laptop"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Hydro Steel 750",
+    "category": "water bottles",
+    "description": "750ml stainless steel insulated water bottle, keeps drinks cold.",
+    "price": "799.00",
+    "stock": 18,
+    "tags": [
+      "750ml",
+      "steel",
+      "insulated"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Everyday Sip 1000",
+    "category": "water bottles",
+    "description": "1 litre BPA-free plastic water bottle with flip lid.",
+    "price": "299.00",
+    "stock": 25,
+    "tags": [
+      "1L",
+      "BPA-free"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Trail Flask 1000",
+    "category": "water bottles",
+    "description": "1 litre vacuum insulated steel bottle for hiking and travel.",
+    "price": "1199.00",
+    "stock": 8,
+    "tags": [
+      "1L",
+      "steel",
+      "insulated"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Glass Pure 500",
+    "category": "water bottles",
+    "description": "500ml glass water bottle with protective silicone sleeve.",
+    "price": "599.00",
+    "stock": 6,
+    "tags": [
+      "500ml",
+      "glass"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Sport Squeeze 750",
+    "category": "water bottles",
+    "description": "750ml lightweight sports bottle with easy squeeze nozzle.",
+    "price": "249.00",
+    "stock": 0,
+    "tags": [
+      "750ml",
+      "sport"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Desk Thermo 500",
+    "category": "water bottles",
+    "description": "500ml insulated bottle with leak-resistant screw lid.",
+    "price": "699.00",
+    "stock": 1,
+    "tags": [
+      "500ml",
+      "insulated"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "TypeLite Compact",
+    "category": "keyboards",
+    "description": "Compact wired USB keyboard, quiet membrane keys for office typing.",
+    "price": "699.00",
+    "stock": 14,
+    "tags": [
+      "wired",
+      "membrane"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "KeyForge TKL",
+    "category": "keyboards",
+    "description": "Tenkeyless mechanical keyboard with tactile switches and white backlight.",
+    "price": "2499.00",
+    "stock": 9,
+    "tags": [
+      "mechanical",
+      "tactile",
+      "TKL"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "MultiDevice Keys",
+    "category": "keyboards",
+    "description": "Wireless Bluetooth keyboard pairs with three devices, slim design.",
+    "price": "1999.00",
+    "stock": 6,
+    "tags": [
+      "wireless",
+      "bluetooth"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "GameType RGB",
+    "category": "keyboards",
+    "description": "Full-size mechanical gaming keyboard, linear switches, RGB lighting.",
+    "price": "3499.00",
+    "stock": 3,
+    "tags": [
+      "mechanical",
+      "RGB",
+      "linear"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Ergo Split",
+    "category": "keyboards",
+    "description": "Ergonomic split wired keyboard with wrist support for long typing sessions.",
+    "price": "4999.00",
+    "stock": 1,
+    "tags": [
+      "ergonomic",
+      "wired"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Pocket Fold",
+    "category": "keyboards",
+    "description": "Foldable wireless Bluetooth keyboard for tablets and travel.",
+    "price": "1599.00",
+    "stock": 0,
+    "tags": [
+      "wireless",
+      "foldable"
+    ]
+  }
+]
